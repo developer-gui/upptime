@@ -1,7 +1,7 @@
 url: $SECRET_SITE_3
-status: up
-code: 200
-responseTime: 4621
-lastUpdated: 2026-12-08T18:18:11.383Z
+status: down
+code: 503
+responseTime: 987
+lastUpdated: 2026-12-09T04:21:21.030Z
 startTime: 2026-11-09T07:48:31.177Z
 generator: Upptime <https://github.com/upptime/upptime>
