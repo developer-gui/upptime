@@ -4,16 +4,16 @@
     "url": "https://gui-group.co.id/",
     "icon": "https://icons.duckduckgo.com/ip3/gui-group.co.id.ico",
     "slug": "company-profile",
-    "status": "up",
-    "uptime": "94.33%",
-    "uptimeDay": "76.16%",
-    "uptimeWeek": "84.90%",
-    "uptimeMonth": "90.78%",
-    "uptimeYear": "94.33%",
+    "status": "down",
+    "uptime": "94.34%",
+    "uptimeDay": "75.36%",
+    "uptimeWeek": "86.79%",
+    "uptimeMonth": "90.76%",
+    "uptimeYear": "94.34%",
     "time": 676,
-    "timeDay": 613,
-    "timeWeek": 645,
-    "timeMonth": 661,
+    "timeDay": 588,
+    "timeWeek": 651,
+    "timeMonth": 658,
     "timeYear": 676,
     "dailyMinutesDown": {
       "2026-12-12": 473,
@@ -28,7 +28,7 @@
       "2026-12-24": 353,
       "2026-12-25": 125,
       "2026-12-26": 108,
-      "2026-12-28": 343
+      "2026-12-28": 355
     }
   },
   {
@@ -36,16 +36,16 @@
     "url": "$SECRET_SITE_1",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "e-website",
-    "status": "up",
-    "uptime": "95.34%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "88.49%",
-    "uptimeMonth": "92.43%",
-    "uptimeYear": "95.34%",
+    "status": "down",
+    "uptime": "95.35%",
+    "uptimeDay": "99.41%",
+    "uptimeWeek": "90.38%",
+    "uptimeMonth": "92.41%",
+    "uptimeYear": "95.35%",
     "time": 2936,
-    "timeDay": 2713,
-    "timeWeek": 2860,
-    "timeMonth": 2838,
+    "timeDay": 2400,
+    "timeWeek": 2861,
+    "timeMonth": 2842,
     "timeYear": 2936,
     "dailyMinutesDown": {
       "2026-12-12": 473,
@@ -58,7 +58,8 @@
       "2026-12-22": 384,
       "2026-12-24": 350,
       "2026-12-25": 122,
-      "2026-12-26": 105
+      "2026-12-26": 105,
+      "2026-12-28": 8
     }
   },
   {
@@ -73,9 +74,9 @@
     "uptimeMonth": "99.64%",
     "uptimeYear": "99.78%",
     "time": 2008,
-    "timeDay": 1964,
-    "timeWeek": 1980,
-    "timeMonth": 2028,
+    "timeDay": 1943,
+    "timeWeek": 1971,
+    "timeMonth": 2031,
     "timeYear": 2008,
     "dailyMinutesDown": {
       "2026-12-14": 160
@@ -86,16 +87,16 @@
     "url": "$SECRET_SITE_3",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "rp-website",
-    "status": "up",
-    "uptime": "92.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "88.98%",
+    "status": "down",
+    "uptime": "92.94%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "90.87%",
     "uptimeMonth": "88.56%",
-    "uptimeYear": "92.91%",
+    "uptimeYear": "92.94%",
     "time": 3836,
-    "timeDay": 3717,
-    "timeWeek": 4034,
-    "timeMonth": 3855,
+    "timeDay": 3296,
+    "timeWeek": 4011,
+    "timeMonth": 3861,
     "timeYear": 3836,
     "dailyMinutesDown": {
       "2026-11-09": 31,
@@ -112,7 +113,8 @@
       "2026-12-22": 368,
       "2026-12-24": 342,
       "2026-12-25": 114,
-      "2026-12-26": 96
+      "2026-12-26": 96,
+      "2026-12-28": 0
     }
   },
   {
@@ -127,8 +129,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 86,
-    "timeDay": 90,
-    "timeWeek": 85,
+    "timeDay": 73,
+    "timeWeek": 84,
     "timeMonth": 82,
     "timeYear": 86,
     "dailyMinutesDown": {}
